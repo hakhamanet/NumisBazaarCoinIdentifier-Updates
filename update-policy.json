@@ -1,8 +1,8 @@
 {
   "platform": "android",
-  "latestBuild": 10030,
+  "latestBuild": 10031,
   "minimumSupportedBuild": 10029,
-  "latestVersion": "0.1.29",
-  "downloadUrl": "https://github.com/hakhamanet/NumisBazaarCoinIdentifier-Updates/releases/download/android-10030/coin-identifier-0.1.29.apk",
+  "latestVersion": "0.1.30",
+  "downloadUrl": "https://github.com/hakhamanet/NumisBazaarCoinIdentifier-Updates/releases/download/android-10031/coin-identifier-0.1.30.apk",
   "releaseNotes": "Automated Android build from main"
 }
